@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Color base de la tarjeta -->
+    <solid android:color="@color/astro_fondo_secundario"/>
+
+    <!-- Bordes redondeados -->
+    <corners android:radius="20dp"/>
+
+</shape>

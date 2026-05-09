@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Gincana AstroBot</string>
+
+    <string name="abrir_menu">Abrir menu</string>
+    <string name="cerrar_menu">Cerrar menu</string>
+</resources>

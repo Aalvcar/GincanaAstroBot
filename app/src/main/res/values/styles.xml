@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <style name="ToolbarAstroBot">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:background">@color/astro_fondo</item>
+        <item name="android:elevation">8dp</item>
+        <item name="title">AstroBot</item>
+        <item name="titleTextColor">@color/astro_azul</item>
+        <item name="navigationIconTint">@color/astro_azul</item>
+    </style>
+
+    <style name="DrawerAstroBot">
+        <item name="android:layout_width">300dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_gravity">start</item>
+        <item name="android:background">@color/astro_fondo_secundario</item>
+        <item name="itemTextColor">@color/astro_blanco</item>
+        <item name="itemIconTint">@color/astro_azul</item>
+    </style>
+
+    <style name="TextHeaderTitulo">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/astro_azul</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextHeaderSubtitulo">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/astro_blanco</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="BottomSheetQuizContainer">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">24dp</item>
+        <item name="android:background">@color/astro_fondo_secundario</item>
+    </style>
+
+    <style name="TextQuizTitulo">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/astro_azul</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="TextQuizTipo">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/astro_blanco</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+
+        <item name="android:layout_marginTop">10dp</item>
+    </style>
+
+    <style name="TextQuizDescripcion">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/astro_blanco</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginTop">16dp</item>
+    </style>
+
+    <style name="InputQuiz">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/astro_blanco</item>
+        <item name="android:textColorHint">#BBBBBB</item>
+        <item name="android:backgroundTint">@color/astro_azul</item>
+        <item name="android:layout_marginTop">20dp</item>
+    </style>
+
+    <style name="ButtonQuizEnviar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">20dp</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <color name="astro_fondo">#0D1B2A</color>
+    <color name="astro_fondo_secundario">#132238</color>
+    <color name="astro_azul">#4FC3F7</color>
+    <color name="astro_azul2">#0D75B6</color>
+    <color name="astro_morado">#7C4DFF</color>
+    <color name="astro_blanco">#FFFFFF</color>
+    <color name="splash_fondo">#0D1B2A</color>
+</resources>
